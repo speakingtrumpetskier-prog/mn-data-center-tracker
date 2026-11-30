@@ -1,5 +1,5 @@
 // Minnesota Data Center Tracker - Project Data
-// Last updated: November 16, 2026
+// Last updated: November 30, 2026
 // Auto-updated weekly via GitHub Actions
 
 /*
@@ -1200,8 +1200,9 @@ const projectData = [
         lng: -93.5863,
         acres: 3.223,
         sqft: 58000,
+        mw: 33,
         currentStatus: "The applicant withdrew both the ordinance amendment and CUP applications July 10 after City Council rejected the zoning text amendment. On Aug. 3, the council adopted a one-year moratorium on data center land-use approvals. No approval for a data center at 19178 Industrial Blvd NW is pending.",
-        notes: "Applicant Michael Margulies, representing Elk River Capital LLC (Swervo Development), proposed repurposing part of an existing industrial building into a 58,000-square-foot data center. The applications were withdrawn July 10, 2026, and the city subsequently adopted a one-year data center moratorium.",
+        notes: "Applicant Michael Margulies, representing Elk River Capital LLC (Swervo Development), proposed repurposing part of an existing industrial building into a 58,000-square-foot data center. The applications were withdrawn July 10, 2026, and the city subsequently adopted a one-year data center moratorium. The withdrawn application requested up to 33 MW, with an initial 23 MW phase.",
         litigation: { active: false },
         timeline: [
             { date: "2026-08-03", event: "City Council adopted Ordinance 26-17, establishing a one-year moratorium on data center land-use approvals" },
@@ -1217,6 +1218,7 @@ const projectData = [
             utilities: { status: "unknown" }
         },
         sources: [
+            { name: "City of Elk River - June 15, 2026 Council Packet", url: "https://elkrivermn.portal.civicclerk.com/event/332/files/attachment/4836" },
             { name: "Elk River Data Center - Timeline", url: "https://elkriverdatacenter.com/timeline/" },
             { name: "City Council Meeting - July 6, 2026", url: "https://elkriver.viebit.com/watch?hash=wyb78XEL9d2ntnS5" },
             { name: "August 3, 2026 City Council Record", url: "https://elkrivermn.portal.civicclerk.com/event/613/overview" },
@@ -1224,7 +1226,7 @@ const projectData = [
             { name: "City of Elk River - Public Hearings", url: "https://www.elkrivermn.gov/1678/Public-Hearings" },
             { name: "Notice of Public Hearing (PDF)", url: "https://www.elkrivermn.gov/DocumentCenter/View/19540/Notice-of-Public-Hearing-Conditional-Use-Permit-and-Ordinance-Amendment-for-Michael-Margulies---data-center" }
         ],
-        lastUpdated: "2026-09-07"
+        lastUpdated: "2026-11-30"
     },
     {
         id: 31,
@@ -1440,6 +1442,67 @@ const projectData = [
             { name: "Oppidan - June 5, 2025 Groundbreaking", url: "https://oppidan.com/blog/connect-data-centers-powered-by-oppidan-breaks-ground-on-new-data-center-in-eagan" }
         ],
         lastUpdated: "2026-11-16"
+    },
+    {
+        id: 38,
+        name: "Project Sunflower / Link Logistics Fridley",
+        status: "watching",
+        city: "Fridley",
+        county: "Anoka",
+        lat: 45.0584,
+        lng: -93.2768,
+        acres: 41,
+        sqft: 676000,
+        mw: 252,
+        currentStatus: "Link Logistics presented an early two-building data center concept at a Nov. 5 joint work session. The City says no formal application has been filed and no decision has been made.",
+        notes: "The concept shows two buildings at the former BAE Systems site at 4800 East River Road and an on-site Xcel Energy substation. The project would require an amendment to the master site plan and formal environmental review. The map marker is approximate.",
+        litigation: { active: false },
+        timeline: [
+            { date: "2026-11-25", event: "City published a project update confirming that no formal application had been filed" },
+            { date: "2026-11-05", event: "Link Logistics presented the concept at a joint City Council and Housing and Redevelopment Authority work session" }
+        ],
+        permits: {
+            environmentalReview: { status: "not_started", detail: "Formal environmental review would be required" },
+            localZoning: { status: "not_started", detail: "The concept would require a master site plan amendment" },
+            buildingPermit: { status: "not_started" },
+            utilities: { status: "unknown", detail: "The concept includes a proposed Xcel Energy substation and 252 MW of utility power" }
+        },
+        sources: [
+            { name: "City of Fridley - Nov. 25 Project Update", url: "https://www.fridleymn.gov/News-articles/2026-News/Open-Letter-from-Mayor-Ostwald-Regarding-Data-Center-Proposal" },
+            { name: "City of Fridley - Nov. 5 Work Session Draft Minutes", url: "https://www.fridleymn.gov/files/assets/city/v/1/city-managers-office/documents/new-folder/11-05-2026-joint-hra-and-council-meeting-minutes-not-yet-approved.pdf" }
+        ],
+        lastUpdated: "2026-11-30"
+    },
+    {
+        id: 39,
+        name: "AAIM Minnesota 4 / Compass Minnesota 2",
+        status: "operational",
+        city: "Blue Earth",
+        county: "Faribault",
+        lat: 43.6410,
+        lng: -94.1100,
+        acres: null,
+        sqft: null,
+        mw: 7.5,
+        currentStatus: "AAIM lists Minnesota 4 as an operating 7.5 MW mobile data center. Compass Mining announced a 7.5 MW AAIM-developed Minnesota facility under the hosting name Minnesota 2.",
+        notes: "AAIM describes Minnesota 4 as a facility made up of self-contained mobile units. The map marker shows the approximate city location. The parcel and facility footprint are undisclosed.",
+        litigation: { active: false },
+        timeline: [
+            { date: "2025-09-04", event: "Compass Mining announced that it had energized its 7.5 MW Minnesota 2 hosting site developed by AAIM" },
+            { date: "2024-10", event: "AAIM's reported in-service date for Minnesota 4" }
+        ],
+        permits: {
+            environmentalReview: { status: "unknown" },
+            localZoning: { status: "unknown" },
+            buildingPermit: { status: "unknown" },
+            utilities: { status: "approved", detail: "AAIM reports 7.5 MW online" }
+        },
+        sources: [
+            { name: "AAIM - Minnesota 4 Energy Park", url: "https://www.aaimdc.com/data-centers/minnesota-4/" },
+            { name: "Compass Mining - 7.5 MW Minnesota Site Announcement", url: "https://www.prnewswire.com/news-releases/compass-mining-energizes-new-7-5-mw-site-in-minnesota-302546330.html" },
+            { name: "Blandin on Broadband - Minnesota County Review", url: "https://blandinonbroadband.org/2026/11/04/a-look-at-data-center-movement-policies-and-issues-in-each-minnesota-county-2026/" }
+        ],
+        lastUpdated: "2026-11-30"
     }
 ];
 
